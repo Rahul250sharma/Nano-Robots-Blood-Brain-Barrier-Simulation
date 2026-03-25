@@ -1,0 +1,4 @@
+[console_scripts]
+environment_node = bbb_breach.environment_node:main
+graph_node = bbb_breach.graph_node:main
+robot_controller = bbb_breach.robot_controller:main

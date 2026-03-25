@@ -1,0 +1,41 @@
+running egg_info
+creating ../../build/bbb_breach/bbb_breach.egg-info
+writing ../../build/bbb_breach/bbb_breach.egg-info/PKG-INFO
+writing dependency_links to ../../build/bbb_breach/bbb_breach.egg-info/dependency_links.txt
+writing entry points to ../../build/bbb_breach/bbb_breach.egg-info/entry_points.txt
+writing requirements to ../../build/bbb_breach/bbb_breach.egg-info/requires.txt
+writing top-level names to ../../build/bbb_breach/bbb_breach.egg-info/top_level.txt
+writing manifest file '../../build/bbb_breach/bbb_breach.egg-info/SOURCES.txt'
+reading manifest file '../../build/bbb_breach/bbb_breach.egg-info/SOURCES.txt'
+writing manifest file '../../build/bbb_breach/bbb_breach.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build
+creating /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib
+creating /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach
+copying bbb_breach/robot_controller.py -> /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach
+copying bbb_breach/__init__.py -> /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach
+copying bbb_breach/environment_node.py -> /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach
+running install
+running install_lib
+creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach
+copying /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach/robot_controller.py -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach
+copying /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach/__init__.py -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach
+copying /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach/environment_node.py -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach
+byte-compiling /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach/robot_controller.py to robot_controller.cpython-312.pyc
+byte-compiling /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach/environment_node.py to environment_node.cpython-312.pyc
+running install_data
+creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/ament_index
+creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/ament_index/resource_index
+creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/ament_index/resource_index/packages
+copying resource/bbb_breach -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/ament_index/resource_index/packages
+copying package.xml -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/bbb_breach
+creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/bbb_breach/launch
+copying launch/bbb_simulation.launch.py -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/bbb_breach/launch
+running install_egg_info
+Copying ../../build/bbb_breach/bbb_breach.egg-info to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach-1.0.0-py3.12.egg-info
+running install_scripts
+Installing environment_node script to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/bbb_breach
+Installing robot_controller script to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/bbb_breach
+writing list of installed files to '/home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/install.log'

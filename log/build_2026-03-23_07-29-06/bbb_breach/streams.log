@@ -1,0 +1,43 @@
+[1.594s] Invoking command in '/home/rahul_sharma/ros2_nanobot_ws/src/bbb_breach': PYTHONPATH=/home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bbb_breach build --build-base /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build install --record /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/install.log --single-version-externally-managed install_data
+[1.870s] running egg_info
+[1.870s] creating ../../build/bbb_breach/bbb_breach.egg-info
+[1.887s] writing ../../build/bbb_breach/bbb_breach.egg-info/PKG-INFO
+[1.888s] writing dependency_links to ../../build/bbb_breach/bbb_breach.egg-info/dependency_links.txt
+[1.888s] writing entry points to ../../build/bbb_breach/bbb_breach.egg-info/entry_points.txt
+[1.889s] writing requirements to ../../build/bbb_breach/bbb_breach.egg-info/requires.txt
+[1.889s] writing top-level names to ../../build/bbb_breach/bbb_breach.egg-info/top_level.txt
+[1.889s] writing manifest file '../../build/bbb_breach/bbb_breach.egg-info/SOURCES.txt'
+[1.926s] reading manifest file '../../build/bbb_breach/bbb_breach.egg-info/SOURCES.txt'
+[1.927s] writing manifest file '../../build/bbb_breach/bbb_breach.egg-info/SOURCES.txt'
+[1.928s] running build
+[1.928s] running build_py
+[1.928s] creating /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build
+[1.928s] creating /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib
+[1.928s] creating /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach
+[1.928s] copying bbb_breach/robot_controller.py -> /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach
+[1.929s] copying bbb_breach/__init__.py -> /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach
+[1.929s] copying bbb_breach/environment_node.py -> /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach
+[1.929s] running install
+[1.935s] running install_lib
+[1.954s] creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach
+[1.954s] copying /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach/robot_controller.py -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach
+[1.954s] copying /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach/__init__.py -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach
+[1.954s] copying /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build/lib/bbb_breach/environment_node.py -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach
+[1.955s] byte-compiling /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach/robot_controller.py to robot_controller.cpython-312.pyc
+[1.958s] byte-compiling /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach/__init__.py to __init__.cpython-312.pyc
+[1.958s] byte-compiling /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach/environment_node.py to environment_node.cpython-312.pyc
+[1.966s] running install_data
+[1.966s] creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/ament_index
+[1.966s] creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/ament_index/resource_index
+[1.966s] creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/ament_index/resource_index/packages
+[1.967s] copying resource/bbb_breach -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/ament_index/resource_index/packages
+[1.967s] copying package.xml -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/bbb_breach
+[1.967s] creating /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/bbb_breach/launch
+[1.968s] copying launch/bbb_simulation.launch.py -> /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/share/bbb_breach/launch
+[1.971s] running install_egg_info
+[1.990s] Copying ../../build/bbb_breach/bbb_breach.egg-info to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach-1.0.0-py3.12.egg-info
+[1.991s] running install_scripts
+[2.118s] Installing environment_node script to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/bbb_breach
+[2.118s] Installing robot_controller script to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/bbb_breach
+[2.119s] writing list of installed files to '/home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/install.log'
+[2.149s] Invoked command in '/home/rahul_sharma/ros2_nanobot_ws/src/bbb_breach' returned '0': PYTHONPATH=/home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bbb_breach build --build-base /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build install --record /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/install.log --single-version-externally-managed install_data

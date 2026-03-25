@@ -1,0 +1,6 @@
+source;share/bbb_breach/hook/pythonpath.ps1
+source;share/bbb_breach/hook/pythonpath.dsv
+source;share/bbb_breach/hook/pythonpath.sh
+source;share/bbb_breach/hook/ament_prefix_path.ps1
+source;share/bbb_breach/hook/ament_prefix_path.dsv
+source;share/bbb_breach/hook/ament_prefix_path.sh

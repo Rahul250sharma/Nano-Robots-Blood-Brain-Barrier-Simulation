@@ -1,0 +1,23 @@
+[0.883s] Invoking command in '/home/rahul_sharma/ros2_nanobot_ws/src/bbb_breach': PYTHONPATH=/home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bbb_breach build --build-base /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build install --record /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/install.log --single-version-externally-managed install_data
+[1.096s] running egg_info
+[1.110s] writing ../../build/bbb_breach/bbb_breach.egg-info/PKG-INFO
+[1.112s] writing dependency_links to ../../build/bbb_breach/bbb_breach.egg-info/dependency_links.txt
+[1.112s] writing entry points to ../../build/bbb_breach/bbb_breach.egg-info/entry_points.txt
+[1.113s] writing requirements to ../../build/bbb_breach/bbb_breach.egg-info/requires.txt
+[1.113s] writing top-level names to ../../build/bbb_breach/bbb_breach.egg-info/top_level.txt
+[1.142s] reading manifest file '../../build/bbb_breach/bbb_breach.egg-info/SOURCES.txt'
+[1.142s] writing manifest file '../../build/bbb_breach/bbb_breach.egg-info/SOURCES.txt'
+[1.143s] running build
+[1.143s] running build_py
+[1.144s] running install
+[1.149s] running install_lib
+[1.165s] running install_data
+[1.166s] running install_egg_info
+[1.181s] removing '/home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach-1.0.0-py3.12.egg-info' (and everything under it)
+[1.183s] Copying ../../build/bbb_breach/bbb_breach.egg-info to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages/bbb_breach-1.0.0-py3.12.egg-info
+[1.184s] running install_scripts
+[1.282s] Installing environment_node script to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/bbb_breach
+[1.284s] Installing graph_node script to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/bbb_breach
+[1.284s] Installing robot_controller script to /home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/bbb_breach
+[1.285s] writing list of installed files to '/home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/install.log'
+[1.307s] Invoked command in '/home/rahul_sharma/ros2_nanobot_ws/src/bbb_breach' returned '0': PYTHONPATH=/home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rahul_sharma/ros2_nanobot_ws/install/bbb_breach/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bbb_breach build --build-base /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/build install --record /home/rahul_sharma/ros2_nanobot_ws/build/bbb_breach/install.log --single-version-externally-managed install_data
